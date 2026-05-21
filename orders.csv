@@ -1,0 +1,26 @@
+order_id,customer_name,product,category,quantity,unit_price,total_price,status,order_date,city
+1001,Aman Sharma,Wireless Headphones,Electronics,1,2999,2999,Delivered,2024-01-05,Mumbai
+1002,Priya Mehta,Running Shoes,Footwear,2,1499,2998,Delivered,2024-01-07,Delhi
+1003,Rahul Gupta,Python Cookbook,Books,1,599,599,Delivered,2024-01-10,Bangalore
+1004,Sneha Joshi,Yoga Mat,Sports,1,899,899,Cancelled,2024-01-12,Pune
+1005,Vikram Singh,Laptop Stand,Electronics,1,1299,1299,Delivered,2024-01-15,Chennai
+1006,Divya Nair,Fiction Novel,Books,3,399,1197,Delivered,2024-01-18,Hyderabad
+1007,Arjun Reddy,Basketball,Sports,1,749,749,Shipped,2024-01-20,Kolkata
+1008,Neha Kapoor,Face Cream,Beauty,2,649,1298,Delivered,2024-01-22,Mumbai
+1009,Karan Patel,Noise Cancelling Earbuds,Electronics,1,3499,3499,Delivered,2024-02-01,Delhi
+1010,Meera Iyer,Cooking Oil 5L,Groceries,4,280,1120,Delivered,2024-02-03,Bangalore
+1011,Rohan Malhotra,Dumbbell Set,Sports,1,2199,2199,Cancelled,2024-02-05,Mumbai
+1012,Anjali Desai,Sunscreen SPF50,Beauty,1,449,449,Delivered,2024-02-08,Pune
+1013,Suresh Kumar,Smart Watch,Electronics,1,4999,4999,Delivered,2024-02-10,Chennai
+1014,Pooja Verma,Office Chair,Furniture,1,8999,8999,Shipped,2024-02-12,Hyderabad
+1015,Amit Choudhary,Almonds 500g,Groceries,2,650,1300,Delivered,2024-02-15,Delhi
+1016,Kavita Rao,Mystery Novel,Books,2,349,698,Delivered,2024-02-18,Bangalore
+1017,Deepak Sharma,Bluetooth Speaker,Electronics,1,1799,1799,Delivered,2024-02-20,Mumbai
+1018,Ritu Singh,Treadmill,Sports,1,24999,24999,Delivered,2024-03-01,Delhi
+1019,Manoj Tiwari,Moisturiser,Beauty,3,299,897,Cancelled,2024-03-04,Pune
+1020,Lakshmi Menon,Desk Lamp,Furniture,1,1099,1099,Delivered,2024-03-07,Chennai
+1021,Nitin Jain,USB-C Hub,Electronics,2,999,1998,Delivered,2024-03-10,Bangalore
+1022,Swati Bose,Rice 10kg,Groceries,1,550,550,Delivered,2024-03-12,Kolkata
+1023,Harish Nair,Protein Powder,Sports,1,1899,1899,Delivered,2024-03-15,Hyderabad
+1024,Priyanka Dutta,Foundation,Beauty,1,799,799,Shipped,2024-03-18,Mumbai
+1025,Sanjay Agarwal,Bookshelf,Furniture,1,3499,3499,Delivered,2024-03-20,Delhi
